@@ -1,0 +1,5 @@
+RPi.GPIO
+mfrc522
+spidev
+RPLCD
+mysql-connector-python

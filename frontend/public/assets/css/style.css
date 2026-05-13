@@ -1,0 +1,29 @@
+
+.sidebar {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    max-width: 80%;
+    background-color: #2C3E50;
+    padding: 8px;
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid transparent;
+    border-radius: 30px;
+}
+
+.sidebar .material-icons {
+    padding: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    color: #16A085;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.sidebar a:hover {
+    background-color: #1ac698;
+    border-radius: 50%;
+}
